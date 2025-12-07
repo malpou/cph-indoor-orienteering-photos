@@ -1,2 +1,26 @@
 /*
   Cache-Control: public, max-age=2592000
+
+/*.css
+  Content-Type: text/css
+
+/*.js
+  Content-Type: application/javascript
+
+/public/*.css
+  Content-Type: text/css
+
+/public/*.js
+  Content-Type: application/javascript
+
+/public/videojs/*.js
+  Content-Type: application/javascript
+
+/public/videojs/*.css
+  Content-Type: text/css
+
+/public/lightgallery/js/*.js
+  Content-Type: application/javascript
+
+/public/lightgallery/css/*.css
+  Content-Type: text/css
